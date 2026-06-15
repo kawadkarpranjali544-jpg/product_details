@@ -38,7 +38,7 @@ products = [
     {
         "id":       1,
         "name":     "iPhone 15",
-        "price":    99990,
+        "price":    99999,
         "category": "Electronics",
         "brand":    "Apple",
         "rating":   4.8
